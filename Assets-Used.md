@@ -1,5 +1,1 @@
-**3D Models:**
-
-
-**Audio:**
-http://www.orangefreesounds.com/ocean-waves-and-seagulls-relaxation-sounds/
+https://sites.google.com/view/cs-428-book-ar-project/assets-used?authuser=0
